@@ -2,19 +2,19 @@
 All the MQTT methods are located in the [mqtt.h](https://github.com/IES-Pare-Vitoria/Taula-de-Mescles/blob/master/include/mqtt.h) file.
 
 # Summary
-- [[Methods|methods]]
-- [[Topics|topics]]
+- [Methods](#methods)
+- [Topics](#topics)
 
 # Methods
 ## mqtt_connect
 ### Description
-This is the MQTT setup command. It sets the broker's address and port, callbacks, and updates the [[MQTT Cache|update_mqtt_cache]].
+This is the MQTT setup command. It sets the broker's address and port, callbacks, and updates the [MQTT Cache](#update_mqtt_cache).
 
 ## mqtt_reconnect
 ### Description
 This connects to the broker, and subscribes to all the topics.
 
-This is called automatically when needed from the [[mqtt_loop|mqtt_loop]] method.
+This is called automatically when needed from the [mqtt_loop](#mqtt_loop) method.
 
 ## mqtt_loop
 ### Description
